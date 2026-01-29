@@ -1,7 +1,9 @@
 <template>
   <div>
-    <h1 class="text-3xl font-bold underline text-">
+    <h1 class="text-3xl font-bold underline text-primary">
       Hello world!
     </h1>
+
+    <APPstartUpLoadingAnimation />
   </div>
 </template>
